@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maksym Shpak — Finance, Data & Enterprise Systems | Vienna</title>
+  <meta name="description" content="Portfolio von Maksym Shpak (Wien): Schnittstelle zwischen Finanzen, Datenanalyse (XML, Excel, BI) und Softwareentwicklung (Java, C++, ERP/SAP)." />
+  <meta property="og:title" content="Maksym Shpak — Finance, Data & Enterprise Systems" />
+  <meta property="og:description" content="Wirtschaftsstudent an der FH des BFI Wien mit Praxiserfahrung in Datenautomatisierung, Finanz-Governance und Softwareentwicklung." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Reading Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Ambient Mesh Background -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Glass Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark" aria-label="Maksym Shpak Home">
+        <span class="brand-monogram">MS</span>
+        <span class="brand-text">
+          <strong>Maksym Shpak</strong>
+          <small data-i18n="nav.subtitle">Wien · Finance &amp; Systems</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#impact" data-i18n="nav.impact">Kennzahlen</a>
+        <a href="#experience" data-i18n="nav.experience">Praxiserfahrung</a>
+        <a href="#education" data-i18n="nav.education">Ausbildung &amp; Code</a>
+        <a href="#skills" data-i18n="nav.skills">Kompetenzen</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Language Toggle (DE default / EN) -->
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <!-- Theme Toggle (Light / Dark) -->
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle Dark or Light Mode" title="Theme wechseln">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#impact" data-i18n="nav.impact">Kennzahlen</a>
+      <a href="#experience" data-i18n="nav.experience">Praxiserfahrung</a>
+      <a href="#education" data-i18n="nav.education">Ausbildung &amp; Code</a>
+      <a href="#skills" data-i18n="nav.skills">Kompetenzen</a>
+      <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span id="availabilityText">Offen für Werkstudenten- &amp; Junior-Positionen in Wien</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            Brücke zwischen <span class="text-gradient">Finanzen, Datenanalyse</span> &amp; digitalen Unternehmenssystemen.
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Wirtschaftsstudent an der FH des BFI Wien mit nachgewiesener Praxiserfahrung in XML-Datenautomatisierung, Finanz-Governance (Organisationen bis 30+ Personen) und objektorientierter Programmierung. Ich übersetze komplexe Datenströme in klare Geschäftsentscheidungen.
+          </p>
+
+          <!-- Interactive Recruiter Lens Switcher -->
+          <div class="lens-box">
+            <span class="lens-label" data-i18n="hero.lensLabel">Recruiter-Fokus wählen:</span>
+            <div class="lens-pills" role="group" aria-label="Recruiter Focus Filter">
+              <button type="button" class="lens-pill active" data-lens="all" data-i18n="lens.all">Gesamtprofil (Hybrid)</button>
+              <button type="button" class="lens-pill" data-lens="finance" data-i18n="lens.finance">Finanzen &amp; Controlling</button>
+              <button type="button" class="lens-pill" data-lens="data" data-i18n="lens.data">Data &amp; BI Analytics</button>
+              <button type="button" class="lens-pill" data-lens="tech" data-i18n="lens.tech">ERP, SAP &amp; Software</button>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="assets/CV_Maksym_Shpak.pdf" id="cvDownloadBtn" download class="btn btn-primary magnetic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero.ctaCv">Lebenslauf (PDF)</span>
+            </a>
+
+            <button type="button" id="openCvModalBtn" class="btn btn-secondary magnetic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span data-i18n="hero.ctaPreview">CV Quick-View</span>
+            </button>
+
+            <a href="https://www.linkedin.com/in/maksym-shpak" id="heroLinkedinBtn" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Profile Dossier Card -->
+        <aside class="hero-card reveal" aria-label="Executive Summary Card">
+          <div class="dossier-header">
+            <div class="avatar-frame">
+              <img src="assets/profile.jpg" id="profilePhotoImg" alt="Maksym Shpak Portrait" />
+              <span class="avatar-badge" title="Vienna, Austria">AT</span>
+            </div>
+            <div class="dossier-identity">
+              <h2>Maksym Shpak</h2>
+              <p data-i18n="dossier.role">Finance, Data &amp; Systems Operations</p>
+              <span class="location-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span id="locationText">Wien, Österreich</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="dossier-metrics">
+            <div class="mini-stat" data-tags="data tech">
+              <span class="mini-stat-label">Data &amp; XML</span>
+              <strong>ERP / Katalog-Flows</strong>
+            </div>
+            <div class="mini-stat" data-tags="finance">
+              <span class="mini-stat-label">Finance &amp; NGO</span>
+              <strong>Schatzmeister (30+ Org)</strong>
+            </div>
+            <div class="mini-stat" data-tags="tech data">
+              <span class="mini-stat-label">Engineering</span>
+              <strong>Java · C/C++ · BI</strong>
+            </div>
+            <div class="mini-stat" data-tags="finance data tech">
+              <span class="mini-stat-label" data-i18n="dossier.langLabel">Sprachen</span>
+              <strong>DE (C1) · EN (C2) · UA</strong>
+            </div>
+          </div>
+
+          <div class="dossier-footer">
+            <div class="dynamic-focus-note" id="dynamicFocusNote" data-i18n="focusNote.all">
+              Kombiniert betriebswirtschaftliche Präzision mit algorithmischem Denken für schnelle Einarbeitung in SAP, BI &amp; Finanzprozesse.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== IMPACT STRIP ==================== -->
+    <section class="impact-section" id="impact">
+      <div class="container">
+        <div class="impact-grid">
+          <article class="impact-card reveal" data-tags="data tech finance">
+            <div class="impact-number" data-target="30" data-prefix="20–">20–30</div>
+            <h3 data-i18n="impact.m1.title">Mitarbeitende im Betrieb</h3>
+            <p data-i18n="impact.m1.desc">Verantwortung für XML-Datenströme, Katalog-Massenmoderation, Lieferantenintegration und Preisanalyse bei „Gray Starling“.</p>
+          </article>
+
+          <article class="impact-card reveal" data-tags="finance">
+            <div class="impact-number" data-target="30" data-suffix="+">30+</div>
+            <h3 data-i18n="impact.m2.title">Mitglieder (24 aktiv)</h3>
+            <p data-i18n="impact.m2.desc">Finanzführung, Budgetplanung und Vorstandsberichte als Schatzmeister bei „Jugend der Ukraine e.V.“.</p>
+          </article>
+
+          <article class="impact-card reveal" data-tags="tech data">
+            <div class="impact-number">1. Platz</div>
+            <h3 data-i18n="impact.m3.title">Programmierolympiade</h3>
+            <p data-i18n="impact.m3.desc">Gesamtkiewer Programmierolympiade für Gymnasien — Auszeichnung für Algorithmen und strukturierte Problemlösung.</p>
+          </article>
+
+          <article class="impact-card reveal" data-tags="finance data tech">
+            <div class="impact-number">10,7 / 12</div>
+            <h3 data-i18n="impact.m4.title">Abschluss mit Auszeichnung</h3>
+            <p data-i18n="impact.m4.desc">Akademischer Weg über Kiew und Studienkolleg Kaiserslautern bis zur FH des BFI Wien (datengestütztes Management).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & INTERACTIVE LABS ==================== -->
+    <section class="section-block" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="exp.eyebrow">Praxiserfahrung &amp; Live-Simulationen</span>
+          <h2 class="section-title" data-i18n="exp.title">Messbare Verantwortung in realen Strukturen</h2>
+          <p class="section-subtitle" data-i18n="exp.subtitle">
+            Jede Station verbindet operative Umsetzung mit messbaren Ergebnissen. Testen Sie die interaktiven Module direkt neben den Projekten.
+          </p>
+        </div>
+
+        <div class="experience-stack">
+          <!-- EXPERIENCE 1: GRAY STARLING + INTERACTIVE XML & PRICING SIMULATOR -->
+          <article class="exp-bento reveal" data-tags="data tech finance">
+            <div class="exp-info">
+              <div class="exp-meta">
+                <span class="badge-period">2019 – 2022</span>
+                <span class="badge-scale" data-i18n="exp1.scale">Unternehmensgröße: 20–30 Mitarbeitende</span>
+              </div>
+              <h3 data-i18n="exp1.role">Assistent des Vorstands — Juweliergeschäft „Gray Starling“</h3>
+              <p class="exp-summary" data-i18n="exp1.summary">
+                Steuerung datenintensiver E-Commerce- und Marktplatzprozesse in einem gewachsenen Handelsunternehmen mit 20–30 Beschäftigten. Schnittstelle zwischen Lieferantendaten, technischer XML-Aufbereitung und vertriebsorientierter Preisgestaltung.
+              </p>
+              <ul class="exp-bullets">
+                <li data-i18n="exp1.b1"><strong>XML- &amp; Katalogautomatisierung:</strong> Strukturierte XML-Verarbeitung, Massenmoderation von Produktdaten und Sicherstellung konsistenter Katalogstrukturen.</li>
+                <li data-i18n="exp1.b2"><strong>Lieferanten- &amp; Dropshipping-Integration:</strong> Anbindung externer Bestandsfeeds und Abstimmung reibungsloser Auftrags- und Logistikprozesse.</li>
+                <li data-i18n="exp1.b3"><strong>Preis- &amp; Absatzanalysen:</strong> Laufende Markt- und Margenanalysen sowie Listing-Optimierung zur direkten Umsatzsteigerung.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">XML Processing</span>
+                <span class="tech-tag">Catalog Data Governance</span>
+                <span class="tech-tag">Pricing Analytics</span>
+                <span class="tech-tag">Supplier APIs / Feeds</span>
+                <span class="tech-tag">Excel Modeling</span>
+              </div>
+            </div>
+
+            <!-- Interactive Widget 1: Live XML-to-Catalog & Margin Optimizer -->
+            <div class="interactive-lab" aria-label="Interactive XML and Pricing Lab">
+              <div class="lab-header">
+                <div class="lab-title">
+                  <span class="lab-dot"></span>
+                  <strong data-i18n="lab1.title">Live-Demo: XML-Feed &amp; Margen-Optimierer</strong>
+                </div>
+                <div class="lab-tabs">
+                  <button type="button" class="lab-tab active" data-xml-view="parsed" data-i18n="lab1.tabTable">Katalog-Tabelle</button>
+                  <button type="button" class="lab-tab" data-xml-view="raw">Raw XML</button>
+                </div>
+              </div>
+
+              <div class="lab-body">
+                <div id="xmlParsedView" class="xml-view active">
+                  <table class="mini-table">
+                    <thead>
+                      <tr>
+                        <th>SKU</th>
+                        <th data-i18n="lab1.colItem">Artikel</th>
+                        <th data-i18n="lab1.colCost">EK (€)</th>
+                        <th data-i18n="lab1.colPrice">VK (€)</th>
+                        <th data-i18n="lab1.colMargin">Marge</th>
+                      </tr>
+                    </thead>
+                    <tbody id="xmlCatalogBody"></tbody>
+                  </table>
+                </div>
+
+                <pre id="xmlRawView" class="xml-code-block"><code>&lt;catalog_feed supplier="AT-GOLD-04" status="validated"&gt;
+  &lt;item sku="GS-1042"&gt;
+    &lt;name&gt;Chronograph Heritage 40mm&lt;/name&gt;
+    &lt;cost currency="EUR"&gt;310.00&lt;/cost&gt;
+    &lt;stock&gt;14&lt;/stock&gt;
+  &lt;/item&gt;
+  &lt;item sku="GS-2089"&gt;
+    &lt;name&gt;Solitaire Ring 585 Weißgold&lt;/name&gt;
+    &lt;cost currency="EUR"&gt;420.00&lt;/cost&gt;
+    &lt;stock&gt;8&lt;/stock&gt;
+  &lt;/item&gt;
+&lt;/catalog_feed&gt;</code></pre>
+
+                <div class="lab-slider-box">
+                  <div class="slider-top">
+                    <label for="markupSlider" data-i18n="lab1.sliderLabel">Dynamischer Preisfaktor (Marktplatz-Optimierung):</label>
+                    <span class="mono-pill" id="markupValue">+38%</span>
+                  </div>
+                  <input type="range" id="markupSlider" min="20" max="65" value="38" />
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE 2: JUGEND DER UKRAINE E.V. + INTERACTIVE TREASURY DASHBOARD -->
+          <article class="exp-bento reveal" data-tags="finance data">
+            <div class="exp-info">
+              <div class="exp-meta">
+                <span class="badge-period">2022 – <span data-i18n="common.today">heute</span></span>
+                <span class="badge-scale" data-i18n="exp2.scale">Organisation: 30+ Personen (24 aktive Mitglieder)</span>
+              </div>
+              <h3 data-i18n="exp2.role">Schatzmeister &amp; Vorstandsmitglied — „Jugend der Ukraine e.V.“</h3>
+              <p class="exp-summary" data-i18n="exp2.summary">
+                Gesamtverantwortung für Finanzmanagement, Budgetkontrolle und analytisches Berichtswesen in einer aktiven gemeinnützigen Struktur mit über 30 Beteiligten und 24 aktiven Mitgliedern.
+              </p>
+              <ul class="exp-bullets">
+                <li data-i18n="exp2.b1"><strong>Rechnungswesen &amp; Finanzplanung:</strong> Laufende Budgetierung, Belegprüfung, Mittelverwendungskontrolle und Aufbereitung von Finanzberichten für den Vorstand.</li>
+                <li data-i18n="exp2.b2"><strong>Projektmanagement &amp; Governance:</strong> Strukturierte Koordination von Förderprojekten, politikgestaltenden Simulationen und internen Abläufen.</li>
+                <li data-i18n="exp2.b3"><strong>Verhandlung &amp; Repräsentation:</strong> Souveräne Kommunikation gegenüber Partnern, Stakeholdern und Gremien im internationalen Kontext.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Budgetierung &amp; Controlling</span>
+                <span class="tech-tag">Finanzreporting</span>
+                <span class="tech-tag">Rechnungsprüfung</span>
+                <span class="tech-tag">Governance (30+ Team)</span>
+              </div>
+            </div>
+
+            <!-- Interactive Widget 2: NGO Treasury & Budget Governance Mini-Dashboard -->
+            <div class="interactive-lab" aria-label="Interactive Treasury Dashboard">
+              <div class="lab-header">
+                <div class="lab-title">
+                  <span class="lab-dot"></span>
+                  <strong data-i18n="lab2.title">Treasury-Monitor: Budget- &amp; Ressourcensteuerung</strong>
+                </div>
+                <span class="status-ok" data-i18n="lab2.badge">Abweichung: 0,0%</span>
+              </div>
+
+              <div class="lab-body">
+                <div class="treasury-visual">
+                  <svg class="donut-svg" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="donut-track" cx="60" cy="60" r="46"></circle>
+                    <circle class="donut-seg seg-1" cx="60" cy="60" r="46" stroke-dasharray="122 289" stroke-dashoffset="0"></circle>
+                    <circle class="donut-seg seg-2" cx="60" cy="60" r="46" stroke-dasharray="86 289" stroke-dashoffset="-122"></circle>
+                    <circle class="donut-seg seg-3" cx="60" cy="60" r="46" stroke-dasharray="52 289" stroke-dashoffset="-208"></circle>
+                    <circle class="donut-seg seg-4" cx="60" cy="60" r="46" stroke-dasharray="29 289" stroke-dashoffset="-260"></circle>
+                    <text x="60" y="57" text-anchor="middle" class="donut-big">100%</text>
+                    <text x="60" y="72" text-anchor="middle" class="donut-sub">Audit Ready</text>
+                  </svg>
+
+                  <div class="treasury-legend" id="treasuryLegend">
+                    <button type="button" class="legend-item active" data-budget-idx="0">
+                      <span class="swatch sw-1"></span>
+                      <span data-i18n="lab2.cat1">Projekt- &amp; Bildungsprogramme</span>
+                      <strong>42%</strong>
+                    </button>
+                    <button type="button" class="legend-item" data-budget-idx="1">
+                      <span class="swatch sw-2"></span>
+                      <span data-i18n="lab2.cat2">Konferenzen &amp; Delegationen</span>
+                      <strong>30%</strong>
+                    </button>
+                    <button type="button" class="legend-item" data-budget-idx="2">
+                      <span class="swatch sw-3"></span>
+                      <span data-i18n="lab2.cat3">Administration &amp; Compliance</span>
+                      <strong>18%</strong>
+                    </button>
+                    <button type="button" class="legend-item" data-budget-idx="3">
+                      <span class="swatch sw-4"></span>
+                      <span data-i18n="lab2.cat4">Strategische Rücklage</span>
+                      <strong>10%</strong>
+                    </button>
+                  </div>
+                </div>
+                <div class="treasury-detail" id="treasuryDetail" data-i18n="lab2.detail0">
+                  Mittelallokation für 24 aktive Mitglieder &amp; Projektteams — lückenlose Belegdokumentation und quartalsweise Vorstandsberichte.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE 3 & 4: INTERNATIONAL LEADERSHIP & DIGITAL MEDIA -->
+          <article class="exp-bento reveal" data-tags="tech data finance">
+            <div class="exp-info">
+              <div class="exp-meta">
+                <span class="badge-period">2023 – 2025</span>
+                <span class="badge-scale" data-i18n="exp3.scale">Deutschland &amp; Europa (Berlin · Paderborn · Bakuriani)</span>
+              </div>
+              <h3 data-i18n="exp3.role">Internationale Projektkoordination &amp; Digitale Medien</h3>
+              <p class="exp-summary" data-i18n="exp3.summary">
+                Kombination aus technischer Präzision in digitalen Medienprojekten und souveräner Moderation auf europäischer Bühne.
+              </p>
+              <ul class="exp-bullets">
+                <li data-i18n="exp3.b1"><strong>Youth European Security Conference 25 (Berlin):</strong> Mitglied des Jugendvorstands und Delegierter — Leitung hochrangiger Diskussionen und Koordination zwischen europäischen Nachwuchsführungskräften.</li>
+                <li data-i18n="exp3.b2"><strong>Werbe-Studios von Soldenhoff GmbH (Paderborn):</strong> Praktikum im Bereich 3D-Modellierung, Fotografie und digitale Medienproduktion mit Fokus auf präzise Detailumsetzung im Team.</li>
+                <li data-i18n="exp3.b3"><strong>Erasmus+ Projekt (Bakuriani, Georgien, 2025):</strong> Aktiver Projektpartner in „Environmental Protection in Action“ — interkulturelle Zusammenarbeit in englischer Arbeitssprache.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Executive Moderation</span>
+                <span class="tech-tag">3D &amp; Digital Media</span>
+                <span class="tech-tag">Cross-Border Teams</span>
+                <span class="tech-tag">C1 Deutsch · C2 Englisch</span>
+              </div>
+            </div>
+
+            <!-- Interactive Widget 3: Cross-Border Impact Switcher -->
+            <div class="interactive-lab" aria-label="International Experience Switcher">
+              <div class="lab-header">
+                <div class="lab-title">
+                  <span class="lab-dot"></span>
+                  <strong data-i18n="lab3.title">Projekt-Fokus: Berlin · Paderborn · Georgien</strong>
+                </div>
+                <div class="lab-tabs">
+                  <button type="button" class="lab-tab active" data-intl-tab="berlin">Berlin '25</button>
+                  <button type="button" class="lab-tab" data-intl-tab="paderborn">Paderborn</button>
+                  <button type="button" class="lab-tab" data-intl-tab="erasmus">Erasmus+</button>
+                </div>
+              </div>
+
+              <div class="lab-body" id="intlLabBody">
+                <div class="intl-card">
+                  <div class="intl-badge">Youth European Security Conference 25</div>
+                  <h4 data-i18n="lab3.berlin.head">Moderation &amp; Jugendvorstand</h4>
+                  <p data-i18n="lab3.berlin.desc">Leitung komplexer Debattenformate auf Englisch und Deutsch sowie Koordination internationaler Delegierter unter engem Zeitplan.</p>
+                  <div class="intl-kpis">
+                    <div><span>Format</span><strong>High-Level Panels</strong></div>
+                    <div><span>Sprachen</span><strong>EN (C2) / DE (C1)</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & ALGORITHMIC PLAYGROUND ==================== -->
+    <section class="section-block alt-surface" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="edu.eyebrow">Akademisches Fundament &amp; Algorithmik</span>
+          <h2 class="section-title" data-i18n="edu.title">Von algorithmischer Problemlösung zu datengestütztem Management</h2>
+          <p class="section-subtitle" data-i18n="edu.subtitle">
+            Klicken Sie durch meine Bildungsstationen oder starten Sie den Live-Algorithmus-Visualizer (inspiriert vom 1. Platz bei der Gesamtkiewer Programmierolympiade).
+          </p>
+        </div>
+
+        <div class="edu-playground-grid">
+          <!-- Interactive Academic Trajectory Timeline -->
+          <div class="edu-timeline reveal">
+            <button type="button" class="edu-node active" data-edu-idx="0">
+              <div class="edu-year">2025 – <span data-i18n="common.today">heute</span></div>
+              <div class="edu-content">
+                <h3>FH des BFI Wien · Wien, Österreich</h3>
+                <p data-i18n="edu.n0.sub">Studium der Volkswirtschaftslehre, Betriebswirtschaftslehre und datengestützten Entscheidungsfindung im Management</p>
+                <span class="edu-pill" data-i18n="edu.n0.pill">Fokus: Quantitative Analyse, VWL/BWL &amp; Management-Systeme</span>
+              </div>
+            </button>
+
+            <button type="button" class="edu-node" data-edu-idx="1">
+              <div class="edu-year">2023 – 2024</div>
+              <div class="edu-content">
+                <h3>Studienkolleg Kaiserslautern (W-Kurs) · Deutschland</h3>
+                <p data-i18n="edu.n1.sub">Schwerpunkte: Wirtschaftswissenschaften, Mathematik, Grundlagen der Programmierung und MS-Office</p>
+                <span class="edu-pill" data-i18n="edu.n1.pill">Mathematische &amp; ökonomische Hochschulreife (DACH)</span>
+              </div>
+            </button>
+
+            <button type="button" class="edu-node" data-edu-idx="2">
+              <div class="edu-year">2011 – 2022</div>
+              <div class="edu-content">
+                <h3 data-i18n="edu.n2.title">Kiewer Schule Nr. 53 mit erweitertem Deutschunterricht</h3>
+                <p data-i18n="edu.n2.sub">Abschluss mit Auszeichnung (GPA: 10,7 / 12) · 1. Platz Gesamtkiewer Programmierolympiade · Nationaler Finalist „Jugend debattiert e.V.“</p>
+                <span class="edu-pill" data-i18n="edu.n2.pill">Frühe Zweisprachigkeit &amp; Informatik-Exzellenz</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Creative Interactive Algorithm & Decision Engine Visualizer -->
+          <div class="algo-lab reveal">
+            <div class="lab-header">
+              <div class="lab-title">
+                <span class="lab-dot"></span>
+                <strong data-i18n="algo.title">Algorithmic &amp; Decision Engine (O(n log n) vs. O(n²))</strong>
+              </div>
+              <button type="button" class="btn-mini" id="runAlgoBtn" data-i18n="algo.runBtn">Simulation starten</button>
+            </div>
+
+            <div class="algo-body">
+              <p class="algo-caption" id="eduContextNote" data-i18n="algo.caption">
+                Saubere Algorithmen und strukturierte Datenmodelle reduzieren Rechen- und Prozesszeiten im Betrieb drastisch. Vergleichen Sie in Echtzeit, wie ein optimierter Sortier- und Entscheidungsalgorithmus große Datensätze verarbeitet.
+              </p>
+
+              <div class="algo-bars" id="algoBars" aria-hidden="true"></div>
+
+              <div class="algo-stats">
+                <div class="algo-stat-box">
+                  <span data-i18n="algo.statOps">Operationen (O(n log n))</span>
+                  <strong id="algoOpsCount">64 ops</strong>
+                </div>
+                <div class="algo-stat-box">
+                  <span data-i18n="algo.statNaive">Unoptimiert (O(n²))</span>
+                  <strong id="algoNaiveCount">256 ops</strong>
+                </div>
+                <div class="algo-stat-box highlight">
+                  <span data-i18n="algo.statGain">Effizienzgewinn</span>
+                  <strong id="algoGainText">4.0× schneller</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & COMPETENCY MATRIX ==================== -->
+    <section class="section-block" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="skills.eyebrow">Kompetenz-Architektur</span>
+          <h2 class="section-title" data-i18n="skills.title">Drei Säulen für modernen Unternehmenserfolg</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-pillar reveal" data-tags="finance">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="skills.p1.title">Finanzen, Rechnungswesen &amp; BWL</h3>
+            <ul class="skill-list">
+              <li data-i18n="skills.p1.i1">Budgetierung, Finanzplanung &amp; Soll-Ist-Abweichungsanalysen</li>
+              <li data-i18n="skills.p1.i2">Rechnungsprüfung, Belegwesen &amp; Vorbereitung für Steuerberatung</li>
+              <li data-i18n="skills.p1.i3">Management-Reporting &amp; Kennzahlenaufbereitung (KPIs)</li>
+              <li data-i18n="skills.p1.i4">Volks- und Betriebswirtschaftslehre (FH des BFI Wien)</li>
+            </ul>
+          </article>
+
+          <article class="skill-pillar reveal" data-tags="data">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="skills.p2.title">Datenanalyse, Excel &amp; Business Intelligence</h3>
+            <ul class="skill-list">
+              <li data-i18n="skills.p2.i1">Fortgeschrittenes Excel (Pivot-Tabellen, Verweisfunktionen, SUMMEWENNS)</li>
+              <li data-i18n="skills.p2.i2">Strukturierte XML-Verarbeitung &amp; Bereinigung großer Datensätze</li>
+              <li data-i18n="skills.p2.i3">Power BI Dashboards, Datenmodellierung &amp; Zeitreihenverständnis</li>
+              <li data-i18n="skills.p2.i4">Grundlagen in Python, R &amp; Neuronalen Netzen</li>
+            </ul>
+          </article>
+
+          <article class="skill-pillar reveal" data-tags="tech">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 data-i18n="skills.p3.title">Softwareentwicklung, ERP &amp; Sprachen</h3>
+            <ul class="skill-list">
+              <li data-i18n="skills.p3.i1">Java &amp; C/C++ (Objektorientierte Programmierung &amp; Algorithmen)</li>
+              <li data-i18n="skills.p3.i2">Schnelle Einarbeitung in ERP-/SAP-Landschaften (ABAP/S/4HANA-Logik)</li>
+              <li data-i18n="skills.p3.i3">KI-gestützte Entwicklungs- und Automatisierungs-Workflows</li>
+              <li data-i18n="skills.p3.i4">Deutsch (C1), Englisch (C2), Ukrainisch (Muttersprache)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISUAL GALLERY (EASY PHOTO EXTENSION) ==================== -->
+    <section class="section-block alt-surface" id="gallerySection">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="gal.eyebrow">Einblicke &amp; Dokumente</span>
+          <h2 class="section-title" data-i18n="gal.title">Visuelle Highlights &amp; Lebenslauf</h2>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & EXECUTIVE CTA ==================== -->
+    <section class="section-block" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <span class="eyebrow" data-i18n="contact.eyebrow">Direkter Kontakt</span>
+            <h2 data-i18n="contact.title">Bereit, analytische Stärke und Umsetzungstempo in Ihr Team zu bringen.</h2>
+            <p data-i18n="contact.subtitle">
+              Ob Werkstudentenstelle, Junior-Position im Bereich Finanzen/Controlling, Business Intelligence oder SAP/IT-Systeme — ich freue mich auf ein persönliches Gespräch in Wien oder online.
+            </p>
+
+            <div class="contact-actions">
+              <button type="button" class="btn btn-primary copy-btn" data-copy="maxbucks25@gmail.com" id="copyEmailBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>maxbucks25@gmail.com</span>
+              </button>
+
+              <button type="button" class="btn btn-secondary copy-btn" data-copy="+49 176 84755536" id="copyPhoneBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+49 176 84755536</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="quick-links-box">
+              <a href="https://www.linkedin.com/in/maksym-shpak" id="footerLinkedinLink" target="_blank" rel="noopener noreferrer" class="quick-row">
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/maksym-shpak</span>
+                </div>
+                <span class="arrow">↗</span>
+              </a>
+
+              <a href="assets/CV_Maksym_Shpak.pdf" id="footerCvLink" download class="quick-row">
+                <div>
+                  <strong data-i18n="contact.cvTitle">Lebenslauf (PDF)</strong>
+                  <span data-i18n="contact.cvSub">Direkter Download · Aktuelle Version</span>
+                </div>
+                <span class="arrow">↓</span>
+              </a>
+
+              <a href="mailto:maxbucks25@gmail.com" class="quick-row">
+                <div>
+                  <strong data-i18n="contact.mailTitle">E-Mail schreiben</strong>
+                  <span data-i18n="contact.mailSub">Antwort in der Regel innerhalb von 24h</span>
+                </div>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear">2026</span> Maksym Shpak · <span data-i18n="footer.loc">Wien, Österreich</span></p>
+      <p class="footer-note" data-i18n="footer.note">Built with clean HTML5, CSS3 &amp; Vanilla ES6+ · Ready for GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- ==================== CV QUICK-VIEW MODAL ==================== -->
+  <div class="modal-backdrop" id="cvModal" aria-hidden="true" role="dialog" aria-labelledby="cvModalTitle">
+    <div class="modal-window">
+      <div class="modal-head">
+        <h3 id="cvModalTitle">Curriculum Vitae — Maksym Shpak</h3>
+        <div class="modal-actions">
+          <a href="assets/CV_Maksym_Shpak.pdf" id="modalDownloadCv" download class="btn btn-primary btn-sm">
+            <span data-i18n="hero.ctaCv">PDF Herunterladen</span>
+          </a>
+          <button type="button" class="icon-btn" id="closeCvModalBtn" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <iframe src="assets/CV_Maksym_Shpak.pdf" id="cvPdfFrame" title="Lebenslauf Maksym Shpak PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== IMAGE LIGHTBOX MODAL ==================== -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog">
+    <div class="lightbox-window">
+      <button type="button" class="icon-btn lightbox-close" id="closeLightboxBtn" aria-label="Close">✕</button>
+      <img src="" id="lightboxImg" alt="" />
+      <div class="lightbox-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
